@@ -16,7 +16,7 @@
     "@types/redux-form": "^8.3.0",
     "@types/styled-components": "^5.1.4",
     "@types/validator": "^13.1.0",
-    "axios": "^0.21.1",
+    "axios": "^0.36.0",
     "email-validator": "^2.0.4",
     "pure-react-carousel": "^1.27.6",
     "react": "^16.13.1",
